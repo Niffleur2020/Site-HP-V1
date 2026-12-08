@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Farfadet - Site de fan de Harry Potter</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+        <script type='text/javascript'>
+
+            function vf(n) {
+                if (n == 1) {
+                    alert("c\'est vrai ! Bravo ! ");
+                }
+
+                else {
+                    alert("c\'est faux !");
+                }
+
+            }
+
+            function nb_reponse(n) {
+                alert("Il y a : " + n + " réponse(s)");
+            }
+
+        </script>
+    </head>
+
+    <body>
+        <header class="entete">
+            <a href="#accueil">Farfadet Club</a>
+            <button id="sorcier" type="button" aria-controls="menu" aria-expanded="false">☰ Menu</button>
+            <nav id="menu" class="menu">
+                <a href="index.html">Accueil</a>
+                <a href="actualites.html">Actualités</a>
+                <a href="quiz.html">Quiz</a>
+            </nav>
+        </header>
+        <main>
+            <h1 id="accueil">Quiz sur Harry Potter</h1>
+
+            <div class="quiz">
+
+                <h2><u>Dans quelle maison est Harry Potter ?</u>
+                    <button onclick="nb_reponse(1);">Nombre de réponses</button>
+                </h2>
+
+                <ul>
+                    <li><button onclick="vf('2');">Serpentard</button></li>
+                    <li><button onclick="vf('1');">Gryffondor</button></li>
+                    <li><button onclick="vf('2');">Serdaigle</button></li>
+                    <li><button onclick="vf('2');">Poufsouffle</button></li>
+                </ul>
+
+            </div>
+        </main>
+    </body>
+
+</html>
