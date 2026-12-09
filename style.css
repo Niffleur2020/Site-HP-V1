@@ -14,8 +14,7 @@
 }
 
 #sorcier {
-  background: #DDF849;
-  padding: 10px 15px;
+  background-color: #59366F;
   border: none;
   border-radius: 6px;
   cursor: pointer;
@@ -25,8 +24,8 @@
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #F7F7F7;
-  color: #222;
+  background: #24152F;
+  color: #C5A253;
 }
 
 .entete {
@@ -34,14 +33,118 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 16px;
-  background: #222;
+  background: #17121D;
 }
 
 .entete a {
-  color: white;
+  color: #E8D5B5;
   text-decoration: none;
 }
 
 .entete>a {
   font-weight: bold;
+}
+
+.fond-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.voile-video {
+  position: fixed;
+  inset: 0;
+  background: rgba(23, 18, 29, 0.75);
+  z-index: -1;
+  pointer-events: none;
+}
+
+body {
+  background: transparent;
+}
+
+.entete {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.banniere {
+  min-height: 75vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  position: relative;
+}
+
+.banniere h1 {
+  font-size: clamp(32px, 6vw, 65px);
+}
+
+.banniere p {
+  font-size: 20px;
+}
+
+.bouton {
+  padding: 14px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.decouverte {
+  padding: 50px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 30px auto;
+}
+
+.carte {
+  padding: 25px;
+  border-radius: 12px;
+  background: rgba(56, 35, 68, 0.9);
+  border: 1px solid rgba(197, 162, 83, 0.5);
+}
+
+.carte a {
+  display: inline-block;
+  margin-top: 15px;
+}
+
+@media (min-width: 768px) {
+
+    .menu {
+        display: flex;
+        flex-direction: row;
+        gap: 25px;
+        width: auto;
+    }
+
+    #sorcier {
+        display: none;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .menu.ouverte {
+        display: flex;
+    }
+
 }
