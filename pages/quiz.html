@@ -19,7 +19,7 @@
                 }
 
             }
-            
+
 
             function nb_reponse(n) {
                 alert("Il y a : " + n + " réponse(s)");
@@ -39,20 +39,22 @@
             </nav>
         </header>
         <main>
-            <h1 id="accueil">Quiz sur Harry Potter</h1>
+            <section class="banniere">
+                <h1 id="accueil">Quiz sur Harry Potter</h1>
 
-            <div class="quiz">
+                <div class="quiz">
 
-                <h2><u>Dans quelle maison est Harry Potter ?</u>
-                    <button onclick="nb_reponse(1);">Nombre de réponses</button>
-                </h2>
+                    <h2><u>Dans quelle maison est Harry Potter ?</u>
+                        <button onclick="nb_reponse(1);">Nombre de réponses</button>
+                    </h2>
+            </section>
 
-                <ul>
-                    <li><button onclick="vf('2');">Serpentard</button></li>
-                    <li><button onclick="vf('1');">Gryffondor</button></li>
-                    <li><button onclick="vf('2');">Serdaigle</button></li>
-                    <li><button onclick="vf('2');">Poufsouffle</button></li>
-                </ul>
+            <ul>
+                <li><button onclick="vf('2');">Serpentard</button></li>
+                <li><button onclick="vf('1');">Gryffondor</button></li>
+                <li><button onclick="vf('2');">Serdaigle</button></li>
+                <li><button onclick="vf('2');">Poufsouffle</button></li>
+            </ul>
 
             </div>
         </main>

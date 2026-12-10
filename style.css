@@ -67,10 +67,6 @@ body {
   pointer-events: none;
 }
 
-body {
-  background: transparent;
-}
-
 .entete {
   position: sticky;
   top: 0;
