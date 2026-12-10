@@ -172,3 +172,60 @@ body {
   object-fit: cover;
   border-radius: 12px;
 }
+
+.pied-page {
+    padding: 20px;
+    text-align: center;
+    background: #17121D;
+    color: #E8D5B5;
+}
+
+details {
+    max-width: 800px;
+    margin: 15px auto;
+    padding: 15px;
+    background: rgba(56, 35, 68, 0.9);
+    border-radius: 8px;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+details p {
+    margin-top: 15px;
+}
+
+.carte {
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s;
+}
+
+.carte:hover {
+    transform: translateY(-4px);
+}
+
+.menu a {
+    transition: color 0.2s;
+}
+
+.menu a:hover {
+    color: #C5A253;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .carte,
+    .menu a,
+    .bouton {
+        transition: none;
+    }
+}
+
+.carte img {
+    width: 100%;
+    max-width: 250px;
+    margin: 10px auto;
+    border-radius: 8px;
+}
